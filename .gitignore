@@ -1,0 +1,4 @@
+*.o
+project
+.vscode/
+.DS_Store
