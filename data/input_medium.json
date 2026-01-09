@@ -1,0 +1,26 @@
+{
+  "machines": ["M1", "M2"],
+  "jobs": [
+    {
+      "id": "J1",
+      "operations": [
+        { "machine": "M1", "duration": 2 },
+        { "machine": "M2", "duration": 3 }
+      ]
+    },
+    {
+      "id": "J2",
+      "operations": [
+        { "machine": "M2", "duration": 2 },
+        { "machine": "M1", "duration": 4 }
+      ]
+    },
+    {
+      "id": "J3",
+      "operations": [
+        { "machine": "M1", "duration": 3 },
+        { "machine": "M2", "duration": 1 }
+      ]
+    }
+  ]
+}

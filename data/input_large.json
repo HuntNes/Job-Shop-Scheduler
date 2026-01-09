@@ -1,0 +1,37 @@
+{
+  "machines": ["M1", "M2", "M3"],
+  "jobs": [
+    {
+      "id": "J1",
+      "operations": [
+        { "machine": "M1", "duration": 2 },
+        { "machine": "M2", "duration": 3 },
+        { "machine": "M3", "duration": 2 }
+      ]
+    },
+    {
+      "id": "J2",
+      "operations": [
+        { "machine": "M2", "duration": 4 },
+        { "machine": "M3", "duration": 1 },
+        { "machine": "M1", "duration": 3 }
+      ]
+    },
+    {
+      "id": "J3",
+      "operations": [
+        { "machine": "M3", "duration": 2 },
+        { "machine": "M1", "duration": 2 },
+        { "machine": "M2", "duration": 3 }
+      ]
+    },
+    {
+      "id": "J4",
+      "operations": [
+        { "machine": "M1", "duration": 1 },
+        { "machine": "M3", "duration": 4 },
+        { "machine": "M2", "duration": 2 }
+      ]
+    }
+  ]
+}
